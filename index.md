@@ -10,7 +10,7 @@
 
 # Preface {.unnumbered}
 
-I wanted to write about aspects of life that don't feel reducible to mechanistic frameworks, conveying concepts from my background in neuroscience research to a non-technical audience. I used [Markdown](https://www.markdownguide.org/getting-started/){target="_blank"}, [Obsidian](https://obsidian.md/){target="_blank"}, and [Quarto](https://quarto.org/) to produce an interactive format incorporating hyperlinks, footnotes, and references from across the Web and YouTube. I wrote most of this during a time when I was on a plane for 3+ hours twice a week, over several months.
+I wanted to write about aspects of life that don't feel reducible to mechanistic frameworks, conveying concepts from my background in neuroscience research to a non-technical audience. I used [Markdown](https://www.markdownguide.org/getting-started/){target="_blank"}, [Obsidian](https://obsidian.md/){target="_blank"}, and [Quarto](https://quarto.org/){target="_blank"} to produce an interactive format incorporating hyperlinks, footnotes, and references from across the Web and YouTube. I wrote most of this during a time when I was on a plane for 3+ hours twice a week, over several months.
 
 # Acknowledgments
 
