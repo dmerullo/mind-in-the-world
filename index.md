@@ -1,6 +1,7 @@
 :::: {.content-visible when-format="html"}
 ::: {style="font-style: italic; text-align: center;"}
 
+|
 | To my mother,
 | who had a most creative mind.
 |
