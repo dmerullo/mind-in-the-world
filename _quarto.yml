@@ -19,11 +19,17 @@ book:
     - monster.md
     - anxiety.md
     - psychology.md
+  page-footer: "© 2025 Devin Merullo. All rights reserved."
   
 format:
   pdf:
     toc: true
     number-sections: true
+    include-in-header:
+      text: |
+        \publishers{\small\textcopyright\ 2025 Devin Merullo. All rights reserved.}
+        \dedication{\textit{To my mother,\\ who had a most creative mind.}\\[1em]
+          \href{https://www.haysfuneralhome.com/obituaries/Donna-Jean-Merullo?obId=46228198}{1961--2025}}
   html:
     toc: true
     number-sections: true
