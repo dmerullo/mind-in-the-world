@@ -3,6 +3,7 @@
 
 | To my mother,
 | who had a most creative mind.
+|
 | [1961-2025](https://www.haysfuneralhome.com/obituaries/Donna-Jean-Merullo?obId=46228198){target="_blank"}
 
 :::
